@@ -1,0 +1,11 @@
+denikson-BepInExPack_Valheim-5.4.2360
+DaddyBjorn-KeyWarden-1.0.1
+GoldenJude-Blacksmiths_tools-3.0.0
+GoldenJude-Judes_Equipment-3.0.1
+GoldenJude-Judes_Equipment-3.0.1
+MeadWorks-Core-1.2.4
+MeadWorks-Dungeons-1.2.4
+romaindurand-OverweightSkill-1.0.4
+sighsorry-ServerManager-1.3.2
+ValheimModding-Jotunn-2.30.2
+ValheimModding-YamlDotNet-16.3.0
